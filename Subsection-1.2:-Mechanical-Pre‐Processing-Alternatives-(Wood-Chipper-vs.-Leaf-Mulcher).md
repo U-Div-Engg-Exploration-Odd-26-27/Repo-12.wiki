@@ -1,6 +1,28 @@
-When designing the automated pre-processing shredder for organic substrate matter, two distinct commercial pulverization mechanisms must be evaluated to overcome specific design limitations:
-• Leaf Mulchers (Shredders): These mechanisms are optimized for lightweight materials like fallen leaves and small twigs. They rapidly reduce the volume of low-density organic waste into tiny particles ideal for immediate composting. However, they possess strict mechanical limitations and fail when processing rigid materials larger than a small twig.
-• Wood Chippers: These high-torque industrial systems utilize heavy blade assemblies to slice cleanly through thick, dense organic branches up to 3 inches in diameter. While highly effective for structural yard debris organically dropped from trees, they are mechanically inefficient and oversized for soft, high-moisture household kitchen waste.
-Design Integration Strategy: To achieve a highly reliable compost making machine, the internal chop-shredder assembly must employ a hybrid dual-shaft setup. This configuration leverages the high-torque, slow-speed cutting profile of a small-scale chipper to process tough fibrous twigs, combined with the close-clearance shearing action of a leaf shredder to thoroughly homogenize soft organic waste without clogging.
+### ⚙️ Mechanical Design
 
-text "Selecting Mechanical Pre-Processing Equipment: Wood Chippers versus Leaf Mulchers for Yard Waste," Mehanis Industrial Guides, vol. 34, no. 2, pp. 112-115, 2025.
+#### **Pre-Processing Shredder**
+Evaluating pulverization mechanisms to balance operational limits:
+
+*   **Leaf Mulchers**
+    *   Optimized for lightweight leaves/twigs.
+    *   Rapidly reduces low-density waste volume.
+    *   Fails on materials larger than small twigs.
+*   **Wood Chippers**
+    *   High-torque, heavy blade assembly units.
+    *   Cuts organic branches up to 3 inches thick.
+    *   Oversized/inefficient for soft kitchen waste.
+
+<details>
+<summary>💡 <b>Integration Strategy</b></summary>
+
+*   **Hybrid Dual-Shaft Setup**
+    *   Uses low-speed, high-torque cutting loops.
+    *   Processes tough, fibrous organic twigs easily.
+    *   Applies close-clearance shearing profiles.
+    *   Homogenizes soft waste without clogging.
+</details>
+
+***
+
+### 📚 References
+*   [1] "Selecting Mechanical Pre-Processing Equipment: Wood Chippers versus Leaf Mulchers for Yard Waste," *Mehanis Industrial Guides*, vol. 34, no. 2, pp. 112-115, 2025.
