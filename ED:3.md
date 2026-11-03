@@ -23,15 +23,4 @@
 | Cost              | 8       | datum    | -        | -        | --       |
 | **Score (+)**     |         | datum    | 14       | 24       | 35       |
 | **Score (-)**     |         |          | -28      | -20      | -30      |
-| **Total**         |         |          | **-14**  | **4**    | **5**    |
-
----
-
-## Alternative Designs
-
-| | |
-|:---:|:---:|
-| ![Design 1](images/design1.png)<br>**Design 1 (datum)** | ![Design 2](images/design2.png)<br>**Design 2** |
-| ![Design 3](images/design3.png)<br>**Design 3** | ![Design 4](images/design4.png)<br>**Design 4** |
-
-![Design 5](images/design5.png)
+| **Total**         |         |          | **-14**  | **4**    | **5***   |
