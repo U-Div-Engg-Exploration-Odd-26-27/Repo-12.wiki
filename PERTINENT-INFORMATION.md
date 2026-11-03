@@ -58,6 +58,9 @@ Modern continuous electric systems. Combines micro-technology with aeration and 
 
 ### 📺 Media Reference
 *   [Video Benchmark: 5 Ways To Compost](https://www.youtube.com/watch?v=TmmYdsQ0eVw)
+***
+
+### **1.Machine**
 <img width="500" height="660" alt="pertinent info 1" src="https://github.com/user-attachments/assets/32545218-d09c-40a3-86f4-f1db8d95b9c5" />
 
 
