@@ -123,7 +123,7 @@ Modern continuous electric systems. Combines micro-technology with aeration and 
 ---
 
 
-<img width="600" height="650" alt="666601110-b88c1db7-4701-4669-89a6-4d79e2a6eb9c" src="https://github.com/user-attachments/assets/93a640c6-803f-4c4c-a2a8-2ed91f256371" />
+<img width="500" height="400" alt="666601110-b88c1db7-4701-4669-89a6-4d79e2a6eb9c" src="https://github.com/user-attachments/assets/93a640c6-803f-4c4c-a2a8-2ed91f256371" />
 
 
 #### 📋 Product Specifications
@@ -147,6 +147,8 @@ Modern continuous electric systems. Combines micro-technology with aeration and 
 * **Footprint:** Varies by layout (typically ~500 m² to 3,000+ m² depending on capacity and configuration).
 * **Custom Layout:** Machinery dimensions and conveyor lengths are customized to fit specific factory footprints.
 <img width="507" height="580" alt="Screenshot (96)" src="https://github.com/user-attachments/assets/6693a336-f9c8-41cb-b685-4350ce867ae5" />
+
+
 Katran - OWC is for shredding organic waste. Unmatched performance and thoughtful design make it most suitable to go along with any composting/biogas system.
 
 Size:
