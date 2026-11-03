@@ -24,4 +24,4 @@
 | **Score (+)**     |         | datum    | 14       | 24       | 35       |
 | **Score (-)**     |         |          | -28      | -20      | -30      |
 | **Total**         |         |          | **-14**  | **4**    | **5***   |
-<img width="300" height="3000" alt="image" src="https://github.com/user-attachments/assets/5286487b-9b77-4f00-9e41-0f9a067bb958" />
+<img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/5286487b-9b77-4f00-9e41-0f9a067bb958" />
