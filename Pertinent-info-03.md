@@ -1,9 +1,5 @@
 
-<img width="650" height="650" alt="Double-shaft-Fertilizer-Mixer-5-1" src="https://github.com/user-attachments/assets/b88c1db7-4701-4669-89a6-4d79e2a6eb9c" />
-
-
-
-### 🚜 SX Organic Fertilizer Production Line
+< ertilizer Production Line
 
 ---
 
