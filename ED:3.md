@@ -35,12 +35,3 @@
 | ![Design 3](images/design3.png)<br>**Design 3** | ![Design 4](images/design4.png)<br>**Design 4** |
 
 ![Design 5](images/design5.png)
-**Design 5**
-
----
-
-## Justification
-
-Based on the Pugh chart, **Design 4** has the highest total score (**5**), followed by **Design 3** (**4**) and **Design 2** (**-14**).
-
-*(Write your reasoning here: why the selected design is best for safety, ease of use, portability, use of standard parts, and cost.)*
