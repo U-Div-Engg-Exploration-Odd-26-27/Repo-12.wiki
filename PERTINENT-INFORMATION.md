@@ -122,6 +122,10 @@ Modern continuous electric systems. Combines micro-technology with aeration and 
 
 ---
 
+
+<img width="600" height="650" alt="666601110-b88c1db7-4701-4669-89a6-4d79e2a6eb9c" src="https://github.com/user-attachments/assets/93a640c6-803f-4c4c-a2a8-2ed91f256371" />
+
+
 #### 📋 Product Specifications
 * **Manufacturer:** ShunXin (SX) Machinery
 * **Raw Materials:** Animal manure, agricultural waste, sludge, food waste, etc.
