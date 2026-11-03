@@ -1,0 +1,33 @@
+## 1. Questions and Answers
+
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Questions</th>
+<th>Answers</th>
+<th>Category</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Can the machine convert kitchen waste into compost?</td><td>Yes, it converts biodegradable kitchen waste into useful compost.</td><td>Objective</td></tr>
+<tr><td>2</td><td>Can it accept both wet and dry organic waste?</td><td>Yes, it can handle common wet and dry kitchen waste after suitable preparation.</td><td>Function</td></tr>
+<tr><td>3</td><td>How does the machine process the waste?</td><td>It collects, shreds, mixes, aerates, heats/dries and decomposes the organic waste.</td><td>Function</td></tr>
+<tr><td>4</td><td>Will I have to mix or turn the waste manually?</td><td>No, the mixing and aeration are performed automatically.</td><td>Function</td></tr>
+<tr><td>5</td><td>How is the finished compost collected?</td><td>The finished compost is collected in a removable tray/bin.</td><td>Function</td></tr>
+<tr><td>6</td><td>Will the machine need continuous manual operation?</td><td>No the machine is mix of both manual and automatic as we have to cut down the cost.</td><td>Constraint</td></tr>
+<tr><td>7</td><td>What should be the approximate size?</td><td>It should be compact enough for indoor or balcony use, around 80–100 cm tall.</td><td>Constraint</td></tr>
+<tr><td>8</td><td>How will the machine be powered?</td><td>It will operate using an electrical motor and controlled heating system.</td><td>Function</td></tr>
+<tr><td>9</td><td>What type of waste can it process?</td><td>Fruit and vegetable peels, food scraps, leaves and other biodegradable organic waste.</td><td>Objective</td></tr>
+<tr><td>10</td><td>What is the target cost of the prototype?</td><td>The prototype should target a cost of about ₹7,000 or less.</td><td>Constraint</td></tr>
+<tr><td>11</td><td>How will unpleasant smell be controlled?</td><td>A closed chamber with a carbon/biofilter and controlled ventilation will reduce odour.</td><td>Function</td></tr>
+<tr><td>12</td><td>Where does the processed compost go?</td><td>It goes into a removable collection tray at the bottom of the machine.</td><td>Function</td></tr>
+<tr><td>13</td><td>How often should the collection tray be emptied?</td><td>It should be emptied whenever the tray becomes full, typically every 2–3 days depending on usage.</td><td>Constraint</td></tr>
+<tr><td>14</td><td>How are you going to sense the duration of composting?</td><td>We will check moisture and quality via sensors installed in the bin.</td><td>Function</td></tr>
+<tr><td>15</td><td>Does the machine have any provision for composting powder?</td><td>Yes we can add it through the outlet.</td><td>Function</td></tr>
+</tbody>
+</table>
+
+<div><hr></div><h2><span>2. Problem Definition</span></h2><ul><li><p><span>To develop a compact compost-making machine capable of converting biodegradable kitchen waste into useful compost.</span></p></li><li><p><span>To reduce the amount of organic waste sent to landfills or disposed of as household waste.</span></p></li><li><p><span>To reduce human effort and time required for manually processing and composting organic waste.</span></p></li><li><p><span>To improve composting efficiency by automatically mixing and aerating the organic waste.</span></p></li><li><p><span>To control unpleasant odour and maintain suitable conditions during the composting process.</span></p></li><li><p><span>To develop a simple, practical, and user-friendly composting system suitable for household use.</span></p></li><li><p><span>To integrate waste processing, mixing, aeration, and compost collection into a single working system and demonstrate its effectiveness through a prototype.</span></p></li></ul><div><hr></div><h2><span>3. Functions</span></h2><ul><li><p><span>The machine should be capable of accepting and storing biodegradable organic waste.</span></p></li><li><p><span>The machine should be capable of shredding or reducing the size of the organic waste.</span></p></li><li><p><span>The machine should be able to mix the waste uniformly during the composting process.</span></p></li><li><p><span>The machine should provide proper aeration to support the decomposition of organic waste.</span></p></li><li><p><span>The machine should be capable of controlling suitable temperature and moisture conditions for composting.</span></p></li><li><p><span>The machine should reduce unpleasant odour generated during the decomposition process using a suitable filtering or ventilation system.</span></p></li><li><p><span>The machine should collect and provide easy removal of the finished compost.</span></p></li></ul><div><hr></div><h2><span>4. Constraints</span></h2><ul><li><p><strong><span>Cost:</span></strong><span> The total manufacturing cost of the prototype should not exceed ₹7,000.</span></p></li><li><p><strong><span>Safety:</span></strong><span> The machine should be safe to operate and should include suitable protection for moving and heating components.</span></p></li><li><p><strong><span>Power:</span></strong><span> The machine should operate with low electrical power consumption and should be suitable for a standard household power supply.</span></p></li><li><p><strong><span>Capacity:</span></strong><span> The machine should have sufficient capacity to process daily household biodegradable waste without requiring frequent loading.</span></p></li><li><p><strong><span>Maintenance:</span></strong><span> The machine should be easy to clean, maintain, and operate with minimum manual intervention.</span></p></li><li><p><strong><span>Material:</span></strong><span> The components should be made from durable, corrosion-resistant and easily available materials suitable for handling organic waste.</span></p></li><li><p><strong><span>Environmental:</span></strong><span> The machine should avoid the use of harmful chemicals and should provide an environmentally friendly method of organic-waste processing.</span></p></li></ul><div><hr></div><h2><span>5. Need Statement</span></h2><p><span>Traditional composting of kitchen waste requires regular manual effort and takes considerable time. Problems such as unpleasant smells, insect infestation, improper decomposition, and frequent maintenance often make people avoid composting at home. On the other hand, advanced composting machines are generally costly and may not be affordable for ordinary households and students. Therefore, there is a need for a low-cost, semi-automated composting system that reduces manual work by incorporating waste shredding, heated mixing, and sensor-based temperature monitoring to make the composting process faster, cleaner, and more convenient.</span></p></body></html><!--EndFragment-->
+</body>
+</html>
