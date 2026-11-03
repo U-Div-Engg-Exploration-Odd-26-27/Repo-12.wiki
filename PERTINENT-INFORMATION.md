@@ -87,6 +87,94 @@ Modern continuous electric systems. Combines micro-technology with aeration and 
 
 ---
 
+<img width="600" height="650" alt="pertinent info 2" src="https://github.com/user-attachments/assets/61ed26d1-6d2a-4d6a-9b89-cac33cee96ae" />
+
+
+
+### 🌿 FoodCycler Eco 5
+
+* **Cost:** ₹59,470 *(Approx. subject to seller/import duties on Amazon.in)*
+
+---
+
+#### 📋 Product Specifications
+* **Capacity:** 5 Liters (Large Capacity)
+* **Model:** Eco 5 (ASIN: B0C67N36M1)
+* **Processing Time:** 4 to 9 Hours
+* **Power & Energy:** 120V / 500W (~1.5 kWh per cycle)
+* **Filter System:** Refillable Activated Carbon Pellet Canister
+* **Weight:** ~13.6 kg (30 lbs)
+
+---
+
+#### ✨ Key Features
+* **Vortech™ Grinding System:** Heavy-duty internal blades cut & crush tough scraps, fruit pits, peels, and small bones.
+* **Up to 90% Volume Reduction:** Converts kitchen scraps into a dry, nutrient-rich soil amendment ("Foodilizer").
+* **Odorless & Quiet Operation:** Carbon filtration traps smells, running with low noise (quieter than a dishwasher).
+* **Refillable Carbon Filter:** Eco-friendly design with replaceable carbon pellets instead of single-use plastic filter cartridges.
+* **Single-Touch Operation:** Simple plug-and-play button start with automated multi-phase drying, grinding, and cooling cycles.
+
+---
+
+#### 📐 Dimensions
+* **Dimensions:** 26.2 cm (L) x 35 cm (W) x 35 cm (H) / *(10.9" L x 13.8" W x 13.5" H)*
+< ertilizer Production Line
+
+---
+
+#### 📋 Product Specifications
+* **Manufacturer:** ShunXin (SX) Machinery
+* **Raw Materials:** Animal manure, agricultural waste, sludge, food waste, etc.
+* **Production Capacity:** 1–20 tons/hour *(Configurable per plant size)*
+* **Finished Product:** Powdered or Granular Organic Fertilizer
+* **Main Units:** Compost Turner, Crusher, Mixer, Granulator, Dryer/Cooler, Screener, Packing Machine
+
+---
+
+#### ✨ Key Features
+* **High Efficiency & Automation:** Low labor requirement (2–3 operators required for full operation).
+* **Eco-Friendly & Odorless:** Closed aerobic fermentation and deodorization system to prevent environmental contamination.
+* **Versatile Processing:** Handles various organic waste streams with adjustable moisture control.
+* **Modular Configuration:** Flexible setup tailored to custom factory layouts and capacity needs.
+
+---
+
+#### 📐 Dimensions & Space Requirements
+* **Footprint:** Varies by layout (typically ~500 m² to 3,000+ m² depending on capacity and configuration).
+* **Custom Layout:** Machinery dimensions and conveyor lengths are customized to fit specific factory footprints.
+<img width="507" height="580" alt="Screenshot (96)" src="https://github.com/user-attachments/assets/6693a336-f9c8-41cb-b685-4350ce867ae5" />
+Katran - OWC is for shredding organic waste. Unmatched performance and thoughtful design make it most suitable to go along with any composting/biogas system.
+
+Size:
+50 kg/hour - 500 kg/hour
+
+Single Phase/Three Phase Motor
+
+Product Info:
+Capacity of 100 KG/hour to 1000 KG/hour
+
+Space Required - 1 Square Meters
+
+Comes with Stainless Steel/Coated Mild Steel blades
+
+Ergonomically designed, easy to move
+
+Less vibration and silent working Design
+
+Easy to clean and maintain
+
+Equipments of the machine
+Basic Specification
+Sharp: durable, laser-cut precision blades with high cutting performance.
+Practical: fast feed hopper.
+
+Output Capacity - 300 - 1000 KG/Hour.
+
+Large capacity hopper for a quick and easy feed.
+
+Available in different motor types - Single Phase/Three Phase.
+
 #### 📐 Dimensions & Weight
 * **Dimensions:** ~28 cm x 26 cm x 35 cm (11" x 10.2" x 13.8")
 * **Weight:** ~6.5 kg to 7.5 kg[text](url)
+
