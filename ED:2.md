@@ -31,29 +31,4 @@
 | 7 | Remove finished compost | Bottom slide tray | Side access door | Removable inner basket |
 
 ## Activity 2 - Function Tree
-
-```mermaid
-flowchart TD
-    A[Convert kitchen waste into usable compost]
-
-    A --> B[Receive waste]
-    A --> C[Prepare waste]
-    A --> D[Support decomposition]
-    A --> E[Control composting conditions]
-    A --> F[Handle finished compost]
-
-    B --> B1[Load kitchen waste]
-    B --> B2[Prevent spillage]
-
-    C --> C1[Shred waste into smaller pieces]
-    C --> C2[Add bulking material]
-
-    D --> D1[Mix waste regularly]
-    D --> D2[Supply oxygen]
-
-    E --> E1[Monitor temperature and moisture]
-    E --> E2[Regulate heat and moisture]
-
-    F --> F1[Discharge mature compost]
-    F --> F2[Collect compost for use]
-```
+<img width="433" height="161" alt="image" src="https://github.com/user-attachments/assets/cf23aefc-0c89-4674-b514-8b2331d4a3a2" />
