@@ -36,3 +36,39 @@ To control **unpleasant odour** and **maintain suitable conditions** during the 
 To develop a **simple, practical, and user-friendly** composting system suitable for household use.
 
 To integrate **waste processing, mixing, aeration, and compost collection** into a single working system and demonstrate its **effectiveness through a prototype**.
+
+<h2 align="center">Functions</h2>
+
+The machine should be capable of **accepting and storing biodegradable** organic waste.
+
+The machine should be capable of **shredding or reducing the size** of the organic waste.
+
+The machine should be able to **mix the waste uniformly** during the composting process.
+
+The machine should provide **proper aeration** to support the **decomposition** of organic waste.
+
+The machine should be capable of **controlling suitable temperature and moisture conditions** for composting.
+
+The machine should **reduce unpleasant odour generated** during the decomposition process using a **suitable filtering or ventilation system.**
+
+The machine should collect and **provide easy removal** of the finished compost.
+
+<h2 align="center">Constraints</h2>
+
+**Cost:** The total manufacturing cost of the prototype should **not exceed ₹7,000.**
+
+**Safety:** The machine should be safe to operate and should include **suitable protection for moving and heating components.**
+
+**Power:** The machine should operate with **low electrical power consumption** and should be suitable for a **standard household power supply.**
+
+**Capacity:** The machine should have **sufficient capacity to process daily household biodegradable waste without requiring frequent loading.**
+
+**Maintenance:** The machine should be easy **to clean, maintain, and operate with minimum manual intervention.**
+
+**Material:** The components should be made from **durable, corrosion-resistant and easily available materials** suitable for handling organic waste.
+
+**Environmental:** The machine should **avoid the use of harmful chemicals** and should provide an **environmentally friendly method** of organic-waste processing.
+
+<h2 align="center">Need Statement</h2>
+
+Traditional composting of kitchen waste requires regular manual effort and takes considerable time. Problems such as unpleasant smells, insect infestation, improp... <!-- TEXT CUT OFF IN SCREENSHOT: type the rest of your Need Statement here -->
